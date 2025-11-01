@@ -13,7 +13,7 @@ Once the Cookies are downloaded, the Python decryption script (see below) can be
 
 The BOF is supposed to be run within the `ms-teams.exe` Teams process. The BOF takes no arguments.
 
-<img width="934" height="429" alt="poc" src="https://github.com/user-attachments/assets/7c21e100-4c7b-4c1a-8f7e-fff1e34a1e38" />
+<img width="930" height="400" alt="teams-bof" src="https://github.com/user-attachments/assets/378185c3-383e-4700-a612-c4bf17dfb13c" />
 
 ## Compile BOF 
 Ensure Mingw-w64 and make is installed on the Linux prior to compiling.
