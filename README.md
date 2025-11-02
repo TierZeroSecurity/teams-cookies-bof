@@ -1,5 +1,5 @@
 # teams-cookies-bof
-Steal cookies for Teams, while running within the `ms-teams.exe` process.
+Steal cookies for Teams, while running within the `ms-teams.exe` process. Related post: [https://tierzerosecurity.co.nz/2025/11/03/teams-cookies-bof.html](https://tierzerosecurity.co.nz/2025/11/03/teams-cookies-bof.html)
 
 Based on: [https://blog.randorisec.fr/ms-teams-access-tokens/](https://blog.randorisec.fr/ms-teams-access-tokens/).
 
